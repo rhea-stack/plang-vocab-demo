@@ -250,11 +250,9 @@ function hintCard(d, w, part){ if(!d.hint) return ""; const h=d.hint; const txt=
 // ===================== HOME =====================
 function renderHome(){
   $("#app").innerHTML = `<div class="home">
-    <h1>단어 학습 프로토타입</h1>
-    <p style="color:var(--fg2);margin:0">단어 2개 (stick · present) · 노션 프롬프트 출력값(예문 생성 · 예문 퀴즈 · 해석 힌트) 적용</p>
-    <button class="act" onclick="startMem()"><div><b>암기 학습</b><small>단어 → 뜻 떠올리기 → 3초 선택 → 정답 공개(조각으로 이해해요) → 결과 · 순위</small></div><span>›</span></button>
-    <button class="act" onclick="startUnd(1)"><div><b>이해 학습</b><small>레벨 1~5 · 예문 + 문장 사전 + 힌트 카드 → 7초 선택 → 해설 → 레벨 결과 · 순위</small></div><span>›</span></button>
-    <p style="font-size:12px;color:var(--fg3);margin:0">오답 · 모르겠어요 · 시간 초과는 같은 라운드 끝에 재출제되고, 재출제 정답은 최대 점수 절반이에요. 정답률은 첫 시도 기준.</p>
+    <h1>단어 학습 체험</h1>
+    <button class="act" onclick="startMem()"><div><b>암기 학습</b></div><span>›</span></button>
+    <button class="act" onclick="startUnd(1)"><div><b>이해 학습</b></div><span>›</span></button>
   </div>`;
 }
 function switchTo(mode, lv){ clearTimer(); if(mode==='mem'){ startMem(); } else { startUnd(lv||((S.mode==='und')?S.level:1)); } }
